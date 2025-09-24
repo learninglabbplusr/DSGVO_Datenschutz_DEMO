@@ -1,0 +1,1 @@
+window.globalLoadJsAsset('story_content/6pGlmu8QlNe_captions.js', {"captions":[{"langCode":"de-DE","data":"WEBVTT%0D%0A%0D%0ANOTE%0D%0AKind:%20captions%0D%0ASource:%20Articulate%20Closed%20Captions%20Editor%0D%0ASource%20Version:%203.103.35301.0%0D%0A%0D%0A00:00:00.013%20--%3E%2000:00:03.240%0D%0AKommen%20wir%20zum%20datensicheren%0D%0AVersenden%20von%20E-Mails.%0D%0A%0D%0A"}]})

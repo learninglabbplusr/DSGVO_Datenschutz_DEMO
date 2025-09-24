@@ -1,0 +1,5 @@
+
+(function() {
+    const data = {"transcripts":[{"name":"captions","cues":[{"start":40,"text":"Nun, da du alle Rollen kennst, habe ich\r\neine kleine Aufgabe für dich, Emil."},{"start":5160,"text":"Für deine Lernreise im Datendschungel\r\nhatten wir bei Entdecker-Eck"},{"start":9001,"text":"natürlich\r\neiniges an Outdoorausrüstung bestellt."},{"start":12760,"text":"Für den Versand\r\narbeitet es mit dem Logistikunternehmen"},{"start":15521,"text":"Tropen-Transport zusammen."},{"start":18001,"text":"Entdecker-Eck gab dafür dementsprechend\r\nAdressdaten"},{"start":21241,"text":"an Tropen-Transport weiter."},{"start":23491,"text":"Ordne nachfolgend\r\nbeide Unternehmen der passenden Rolle zu."}]}]};
+    window.globalLoadJsAsset('story_content/5sYlZE1ESq4_transcripts.js', JSON.stringify(data));
+})();
